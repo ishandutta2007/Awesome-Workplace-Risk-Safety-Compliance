@@ -8,6 +8,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Workplace-Risk-Safety-Compliance/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Workplace-Risk-Safety-Compliance?style=flat-square&color=10b981" alt="License" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Workplace-Risk-Safety-Compliance/commits/main"><img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Workplace-Risk-Safety-Compliance?style=flat-square&color=38bdf8" alt="Last Commit" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Workplace-Risk-Safety-Compliance/pulls"><img src="https://img.shields.io/badge/PRs-welcome-10b981?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 # 🛡️ Awesome Workplace Risk & Safety Compliance
@@ -32,6 +33,8 @@ Contributions welcome! Open a PR to add or update entries—keep descriptions fa
 - [🎯 Key Compliance Workflows & Use Cases](#key-compliance-workflows-use-cases)
 - [🤝 How to Contribute](#how-to-contribute)
 - [⚠️ Disclaimer](#disclaimer)
+- [📈 Star History](#star-history)
+- [💖 Support](#support)
 
 ---
 
@@ -139,6 +142,28 @@ Compose a vendor-neutral, self-hosted EHS architecture by combining PostgreSQL-b
 - Workplace safety software must comply with regional regulations (**OSHA, ISO 45001, HSE UK, EU Directives, local labor laws**); self-hosted deployments require independent validation against your jurisdiction's recordkeeping and filing mandates.
 - Open-source EHS projects vary in maturity—for example, **Autonomous EHS Management** explicitly states it does not claim OSHA certification or act as an official regulatory filing tool.
 - SaaS pricing, free-tier/trial limits, and private company revenue/valuation figures reflect publicly available vendor schedules and market intelligence estimates; verify current contract terms and security attestations (e.g., ISO 27001, SOC 2) directly with vendors before procurement.
+
+---
+
+<a id="star-history"></a>
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Workplace-Risk-Safety-Compliance&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Workplace-Risk-Safety-Compliance&type=date&legend=top-left)
+
+---
+
+<a id="support"></a>
+
+## 💖 Support
+
+Thank you for visiting and supporting **Awesome Workplace Risk & Safety Compliance**! 🙏
+
+If this curated list helped you evaluate EHS platforms or discover open-source safety tools, please consider:
+- ⭐ **Starring** this repository to help more safety and engineering teams discover it
+- 🍴 **Forking** and contributing new EHS tools, benchmarks, or compliance resources via PR
+- 📣 **Sharing** it with EHS coordinators, safety managers, and DevOps/operations peers
+- ☕ **Buying me a coffee** on the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 
