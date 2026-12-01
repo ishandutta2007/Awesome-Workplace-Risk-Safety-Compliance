@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Awesome Workplace Risk and Safety Compliance</title>
+  <desc id="banner-desc">Curated ecosystem of SaaS EHS platforms and open-source workplace safety compliance projects.</desc>
+
+  <defs>
+    <!-- Background Gradients -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111e"/>
+      <stop offset="50%" stop-color="#0f1e36"/>
+      <stop offset="100%" stop-color="#0a1628"/>
+    </linearGradient>
+
+    <radialGradient id="emeraldGlow" cx="82%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#0ea5e9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#07111e" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="amberGlow" cx="18%" cy="22%" r="38%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#07111e" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#132642" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0c192d" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <linearGradient id="titleBackdrop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#07111e" stop-opacity="0.92"/>
+      <stop offset="85%" stop-color="#0b172a" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#0b172a" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38bdf8" stroke-width="0.6" stroke-opacity="0.08"/>
+    </pattern>
+
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#020617" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- LAYER 1: Base Background & Blueprint Grid -->
+  <g id="layer-background">
+    <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+    <rect width="1200" height="320" rx="16" fill="url(#gridPattern)"/>
+    <rect width="1200" height="320" rx="16" fill="url(#emeraldGlow)"/>
+    <rect width="1200" height="320" rx="16" fill="url(#amberGlow)"/>
+    <!-- Top safety accent stripe -->
+    <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#accentBar)"/>
+  </g>
+
+  <!-- LAYER 2: Dynamic / Animated Telemetry & Compliance Cards (Right Zone x >= 720) -->
+  <g id="layer-dynamic-telemetry">
+    <!-- Animated radar rings around Safety Shield Hub -->
+    <circle cx="980" cy="158" r="78" fill="none" stroke="#10b981" stroke-width="1.2" stroke-opacity="0.22" stroke-dasharray="6 6">
+      <animateTransform attributeName="transform" type="rotate" from="0 980 158" to="360 980 158" dur="28s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="980" cy="158" r="110" fill="none" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.16" stroke-dasharray="10 8">
+      <animateTransform attributeName="transform" type="rotate" from="360 980 158" to="0 980 158" dur="36s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="980" cy="158" r="52" fill="#10b981" fill-opacity="0.08" stroke="#10b981" stroke-width="1.5" stroke-opacity="0.45">
+      <animate attributeName="r" values="50;58;50" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.45;0.18;0.45" dur="4s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Animated Data Flow Paths connecting compliance nodes -->
+    <path d="M 745 84 C 820 84, 860 158, 932 158" fill="none" stroke="#10b981" stroke-width="1.8" stroke-opacity="0.5" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" values="24;0" dur="2.4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 755 244 C 845 244, 880 176, 932 164" fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-opacity="0.5" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" values="24;0" dur="2.8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 1028 158 C 1070 158, 1085 112, 1120 112" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-opacity="0.45" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" values="20;0" dur="2.2s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Central Right Safety Shield Emblem -->
+    <g transform="translate(952, 128)">
+      <path d="M28 4 L52 14 V32 C52 48 41 60 28 66 C15 60 4 48 4 32 V14 Z" fill="#0f293a" stroke="#10b981" stroke-width="2.4"/>
+      <path d="M18 34 L25 41 L39 25" fill="none" stroke="#34d399" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Dynamic Card 1: Top-Right Compliance Score & Sparkline -->
+    <g filter="url(#softShadow)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="5.5s" repeatCount="indefinite"/>
+      <rect x="735" y="34" width="188" height="78" rx="10" fill="url(#cardBg)" stroke="#1e3a5f" stroke-width="1.2"/>
+      <circle cx="753" cy="52" r="4.5" fill="#10b981">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="765" y="56" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="700" fill="#94a3b8" letter-spacing="0.6">AUDIT READINESS</text>
+      <text x="748" y="84" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="800" fill="#f8fafc">99.4%</text>
+      <!-- Mini animated bar graph -->
+      <rect x="838" y="76" width="8" height="18" rx="2" fill="#334155"/>
+      <rect x="838" y="80" width="8" height="14" rx="2" fill="#10b981"/>
+      <rect x="851" y="70" width="8" height="24" rx="2" fill="#10b981" fill-opacity="0.85"/>
+      <rect x="864" y="64" width="8" height="30" rx="2" fill="#34d399"/>
+      <rect x="877" y="58" width="8" height="36" rx="2" fill="#38bdf8"/>
+      <rect x="890" y="52" width="8" height="42" rx="2" fill="#10b981">
+        <animate attributeName="height" values="36;42;36" dur="3s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="58;52;58" dur="3s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Dynamic Card 2: Bottom-Right CAPA & Incident Telemetry -->
+    <g filter="url(#softShadow)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,5; 0,0" dur="6.2s" repeatCount="indefinite"/>
+      <rect x="745" y="206" width="208" height="78" rx="10" fill="url(#cardBg)" stroke="#1e3a5f" stroke-width="1.2"/>
+      <circle cx="763" cy="224" r="4.5" fill="#f59e0b">
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="775" y="228" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="700" fill="#94a3b8" letter-spacing="0.6">PROACTIVE EHS</text>
+      <text x="758" y="253" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">CAPA · HIRA · TRIR</text>
+      <!-- Animated progress flow bar -->
+      <rect x="758" y="264" width="180" height="6" rx="3" fill="#1e293b"/>
+      <rect x="758" y="264" width="132" height="6" rx="3" fill="#f59e0b">
+        <animate attributeName="width" values="110;156;110" dur="4.5s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Floating Standard Pills on Far Right -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="4.8s" repeatCount="indefinite"/>
+      <rect x="1044" y="48" width="114" height="30" rx="15" fill="#0f293a" stroke="#10b981" stroke-width="1.2"/>
+      <text x="1101" y="67" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="700" fill="#34d399">ISO 45001</text>
+    </g>
+
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,4; 0,0" dur="5.2s" repeatCount="indefinite"/>
+      <rect x="1056" y="102" width="104" height="30" rx="15" fill="#1b263b" stroke="#38bdf8" stroke-width="1.2"/>
+      <text x="1108" y="121" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="700" fill="#7dd3fc">OSHA 300</text>
+    </g>
+
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="5.8s" repeatCount="indefinite"/>
+      <rect x="1048" y="196" width="110" height="30" rx="15" fill="#231f20" stroke="#f59e0b" stroke-width="1.2"/>
+      <text x="1103" y="215" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="700" fill="#fbbf24">PPE &amp; LOTO</text>
+    </g>
+
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,3; 0,0" dur="4.4s" repeatCount="indefinite"/>
+      <rect x="1020" y="246" width="136" height="30" rx="15" fill="#0f293a" stroke="#34d399" stroke-width="1.1"/>
+      <text x="1088" y="265" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="700" fill="#a7f3d0">GHS · SDS Docs</text>
+    </g>
+  </g>
+
+  <!-- LAYER 3: Guaranteed Foreground Backdrop + Title & Subtitle (Always on Top) -->
+  <g id="layer-foreground-title">
+    <!-- Protective high-contrast backdrop behind title/subtitle -->
+    <rect x="0" y="4" width="740" height="316" rx="14" fill="url(#titleBackdrop)"/>
+
+    <!-- Eyebrow Pill -->
+    <rect x="44" y="42" width="330" height="28" rx="14" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="62" cy="56" r="4" fill="#34d399"/>
+    <text x="74" y="60" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#6ee7b7" letter-spacing="1.1">EHS &amp; WORKPLACE COMPLIANCE ECOSYSTEM</text>
+
+    <!-- Main Foreground Title -->
+    <text x="44" y="118" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="-0.6">Awesome Workplace Risk</text>
+    <text x="44" y="166" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="40" font-weight="800" fill="#34d399" letter-spacing="-0.6">&amp; Safety Compliance</text>
+
+    <!-- Foreground Subtitle -->
+    <text x="44" y="206" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16.5" font-weight="500" fill="#cbd5e1">Curated SaaS Platforms &amp; Open-Source Projects for EHS Management,</text>
+    <text x="44" y="230" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16.5" font-weight="500" fill="#cbd5e1">Incident Reporting, CAPA Workflows, Inspections &amp; Audits</text>
+
+    <!-- Foreground Category Chips -->
+    <g transform="translate(44, 254)">
+      <rect x="0" y="0" width="138" height="30" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="69" y="19" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f8fafc">Incident &amp; CAPA</text>
+
+      <rect x="148" y="0" width="146" height="30" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="221" y="19" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f8fafc">Inspections &amp; JSA</text>
+
+      <rect x="304" y="0" width="144" height="30" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="376" y="19" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f8fafc">PPE &amp; SDS Safety</text>
+
+      <rect x="458" y="0" width="142" height="30" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="529" y="19" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f8fafc">Self-Hosted EHS</text>
+    </g>
+  </g>
+</svg>
